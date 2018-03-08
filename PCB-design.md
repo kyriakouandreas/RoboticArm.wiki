@@ -5,3 +5,7 @@ here is a photo of 3D render of the design:
 ![](https://i.imgur.com/voJ5g4r.png)
 and here are the schematics, please note that the numbers of the pins here are different than what it should be on the raspberry pi, that come to be because of the programme we use for PCB.
 ![](https://i.imgur.com/hNfoX64.png)
+and here is the PCB itself, this is the bottom layer of it.
+![](https://i.imgur.com/kKSqKHC.png)
+and here is the top layer of it too.
+![](https://i.imgur.com/r23xh8q.png)
