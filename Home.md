@@ -9,3 +9,5 @@ it is divided into different sections each dealing with a separated part of the 
 [code and GUI](https://github.com/kyriakouandreas/RoboticArm/wiki/the-code-and-GUI)
 
 [user guide](https://github.com/kyriakouandreas/RoboticArm/wiki/user-guide)
+
+for further questions and news follow us on [FaceBook!!](https://www.facebook.com/MidasRoboHand)
