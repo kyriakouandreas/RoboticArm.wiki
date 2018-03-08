@@ -14,4 +14,6 @@ one of the main factors in this project is to have it be easily replicable, for 
 this motor adds the vertical movement to the arm, it replicates the up and down movements of the human arm.
 it holds the most amount of stress compared to the other motors and that should be taken into account when selecting the motor.
 ### second shoulder servo:
-this one provides the horizontal movement of the arm, it replicates the side by side movement of the human arm
+this one provides the horizontal movement of the arm, it replicates the side by side movement of the human arm, it holds almost the same amount of stress as the second shoulder motor, so that also needs to be taken into account when selecting the motor.
+### elbow servo.
+this a horizontal movement motor, the horizontal movement added by this motor is on the same plane as the second shoulder motor, it adds the ability to go around obstacles if they interfere with the path to the point that needs to be reached.
