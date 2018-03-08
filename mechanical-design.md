@@ -6,4 +6,12 @@ list of the numbered parts:
  2. second shoulder servo (provides horizontal movement). 
  3. elbow servo.
  4. claw mount.
-all the motors are servo motors that have a range of 0-270 degrees, {0.05 - 0.25}ms  
+
+all the motors are servo motors that have a range of 0-270 degrees, {0.05 - 0.25}ms on the model we selected if another motor is chosen then changes need to be made accordingly.
+one of the main factors in this project is to have it be easily replicable, for that reason all the files needed to reproduce it are included in this GitHub.
+ now to explain what each motor add to the design.
+### first shoulder servo motor:
+this motor adds the vertical movement to the arm, it replicates the up and down movements of the human arm.
+it holds the most amount of stress compared to the other motors and that should be taken into account when selecting the motor.
+### second shoulder servo:
+this one provides the horizontal movement of the arm, it replicates the side by side movement of the human arm
