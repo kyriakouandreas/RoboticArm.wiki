@@ -18,3 +18,4 @@ this one provides the horizontal movement of the arm, it replicates the side by 
 ### elbow servo.
 this a horizontal movement motor, the horizontal movement added by this motor is on the same plane as the second shoulder motor, it adds the ability to go around obstacles if they interfere with the path to the point that needs to be reached.
 ### claw mount
+the claw itself will rest on this mount, as all the joints its made of plastic, the claw was not added to the design to give the users the freedom to choose their own claw and not be limited to the claw we chose
