@@ -6,3 +6,4 @@ list of the numbered parts:
  2. second shoulder servo (provides horizontal movement). 
  3. elbow servo.
  4. claw mount.
+all the motors are servo motors that have a range of 0-270 degrees, {0.05 - 0.25}ms  
