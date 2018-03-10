@@ -6,7 +6,7 @@ it is divided into different sections each dealing with a separated part of the 
 
 [PCB ](https://github.com/kyriakouandreas/RoboticArm/wiki/PCB-design)
 
-[code and GUI](https://github.com/kyriakouandreas/RoboticArm/wiki/the-code-and-GUI)
+[code and GUI](https://github.com/kyriakouandreas/RoboticArm/wiki/the-code)
 
 [user guide](https://github.com/kyriakouandreas/RoboticArm/wiki/user-guide)
 
