@@ -1,9 +1,10 @@
-##  In this page we will explain, in simple guide, how the user can interfere with the robotic arm.
-All the motors for the robotic arm can be controlled in two different ways. Either using the control knobs on the user interface, or by pressing the buttons on the case of the robotic arm.
+In this page we will explain, in a simple guide, how the user can interact with the robotic arm.
+All the motors for the robotic arm can be controlled in two different ways. Either using the control knobs on the user interface, or by pressing the buttons on the case of the robotic arm. NOTE: Only one motor can be controlled using the buttons at each time!
 
-## Let's analyse how it works!
+# User Interface
 
 ## Arm Control Section
+
 ### 1.Control knobs
 The control knobs is the first way to control each servo separately on the robotic arm. Each knob corresponds to a different servo written above the knob. By moving the knob left or right, the corresponding servo translated this movement accordingly.
 
@@ -29,3 +30,14 @@ In this box the user can choose the threshold temperature explained above. The u
 
 ### 4.Temperature and Pressure Display
 This part is not controllable by the user. It offers the numerical representation of the current temperature and pressure in real time.
+
+# Button Control Box
+
+### 1."Up/Down" / "Left/Right" Buttons
+Those two buttons are operational when the user "exports" a motor to the button control box as explained above. The speed can be also controlled as explained above. Depending on the motor the user chooses, the buttons take the corresponding role of up, down, left, right accordingly. The buttons have a continues signal. This simply means that the servo will keep moving until the button is released ( or the servo reaches its limit).
+
+### 2."Reset" Safety Button
+This button acts as safety mechanism. The button has a maximum priority in the coding and acts as an interrupt. If this button is pressed the system react the same way as if the threshold temperature has been reached.
+
+### 3. Red / Green LED
+The LEDs act as a visual aid to the user. The green LED lights while a movement button is pressed where the red button lights in two cases. The threshold temperature has been exceeded or the "reset" button has been pressed.
