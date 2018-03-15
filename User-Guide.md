@@ -37,6 +37,8 @@ This part is not controllable by the user. It offers the numerical representatio
 
 # Button Control Box
 
+![](https://i.imgur.com/TJjFkDi.jpg)
+
 ### 1."Up/Down" / "Left/Right" Buttons
 Those two buttons are operational when the user "exports" a motor to the button control box as explained above. The speed can be also controlled as explained above. Depending on the motor the user chooses, the buttons take the corresponding role of up, down, left, right accordingly. The buttons have a continues signal. This simply means that the servo will keep moving until the button is released ( or the servo reaches its limit).
 
