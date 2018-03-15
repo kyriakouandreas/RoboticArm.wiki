@@ -1,11 +1,11 @@
 ## PCB design 
-while designing the PCB for this project, we wanted to make able to do more than what initially wanted it to do, just to give the user the freedom and to keep the door open for any development that can be added by a contributor.
-so even tho at this stage we only use 4 servos, the PCB can handle up to 9!.
-here is a photo of 3D render of the design:
+While designing the PCB for this project, we wanted to make possible to do more than what was initially designed to do. In this way we can give the user versatility and keep the door open for any further development added by a contributor.
+Therefore, even though at this stage we only use 4 servos in the initial design, the designed PCB for the controller can handle up to 9!
+Here is a photo of the 3D render of the PCB design design:
 ![](https://i.imgur.com/voJ5g4r.png)
-and here are the schematics, please note that the numbers of the pins here are different than what it should be on the raspberry pi, that come to be because of the programme we use for PCB.
+Here are the schematics, please note that the numbers of the pins here are different than what it should be on the raspberry pi, that come to be because of the programme we use for the PCB.
 ![](https://i.imgur.com/hNfoX64.png)
-and here is the PCB itself, this is the bottom layer of it.
+Here is the PCB itself, this is the bottom layer of the PCB.
 ![](https://i.imgur.com/kKSqKHC.png)
-and here is the top layer of it too.
+where this is the top layer of it.
 ![](https://i.imgur.com/r23xh8q.png)
