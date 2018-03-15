@@ -1,7 +1,7 @@
 ## The Mechanical part:
 This page contains a render of the 3D printed parts and then an explanation of the role of each one will follow
 ![](https://i.imgur.com/zH5w3AP.jpg)
-List of numbered parts:
+## List of numbered parts:
  1. First shoulder servo  (provides vertical   movement). 
  2. Second shoulder servo (provides horizontal movement). 
  3. Elbow servo.
@@ -12,7 +12,7 @@ One of the main factors in this project is to have it be easily replicable, for 
 
  Now to explain what each motor add to the design.
 
-### first shoulder servo motor:
+### First shoulder servo motor:
 This motor adds the vertical movement to the arm. It replicates the up and down movements of the human arm.
 It holds the most amount of stress compared to the other motors and that should be taken into account when selecting the motor.
 
