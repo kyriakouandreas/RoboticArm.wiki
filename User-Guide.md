@@ -1,0 +1,2 @@
+##  In this page we will explain, in simple guide, how the user can interfere with the robotic arm.
+All the motors for the robotic arm can be controlled in two different ways. Either using the control knobs on the user interface, or by pressing the buttons on the case of the robotic arm.
