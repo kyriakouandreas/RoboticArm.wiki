@@ -4,7 +4,8 @@ In this page we will explain, in a simple guide, how the user can interact with 
 All the motors for the robotic arm can be controlled in two different ways. Either using the control knobs on the user interface, or by pressing the buttons on the case of the robotic arm. 
 
 **NOTE: Only one motor can be controlled using the buttons at each time!**
-![](https://imgur.com/6zSsI0x)
+
+![](https://i.imgur.com/6zSsI0x.png)
 
 ## Arm Control Section
 
