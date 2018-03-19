@@ -36,7 +36,7 @@ The class bmp180 is the lowest one, and it works with the sensor hardware. It is
   
 For the motor slave controller branch:
 
-![](https://imgur.com/cgKAJgV)
+![](https://imgur.com/cgKAJgV.jpg)
 
 The servo slave IC can control up to 12 motors. This structure of this branch had a low-level class that represents only one motor and interact directly with the hardware, this makes the motor independent from the control source and the code more legible. 
 ServoController represent the IC itself, as private it has the list of 12 motors that can handle. ServoController is the interface between any user of the class and the low-level access. It provides the necessary public methods for controlling the motors.  
