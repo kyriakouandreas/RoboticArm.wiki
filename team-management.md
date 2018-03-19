@@ -23,8 +23,8 @@ part acquisition, social media engagement, testing, and verification.
 
 ## sharraf eltelbani
 
-PCB design, mechanical design, mechanical testing, 3d printing, and pcb soldering.
+PCB design, mechanical design, mechanical testing, 3d printing, and pcb soldering, choosing motors.
 
 ## daniel alvarez geronimo
 
-*******
+choosing motors, writing the code.
