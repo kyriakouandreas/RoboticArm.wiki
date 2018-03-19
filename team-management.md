@@ -1,5 +1,5 @@
 there many things in this project that relied on each other to be accomplished first, that limited us to a certain workflow that we had to attain to.
-## workflow
+# workflow
 
 first, we got the idea of the project and we had to make a plan on how we will achieve it, the plan took into consideration that we need to finish some parts before others.
 the plan was as follows:
@@ -16,3 +16,15 @@ the plan was as follows:
 10. ******
 11. designing the PCB and sending it to the workshop to be fabricated, and then collecting it.
 12. testing the PCB and mounting the RPI and buttons into the box enclosure.
+# team roles
+## Antreas Kyriacou 
+
+part acquisition, social media engagement, testing, and verification.
+
+## sharraf eltelbani
+
+PCB design, mechanical design, mechanical testing, 3d printing, and pcb soldering.
+
+## daniel alvarez geronimo
+
+*******
