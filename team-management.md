@@ -25,6 +25,6 @@ part acquisition, social media engagement, testing, and verification.
 
 PCB design, mechanical design, mechanical testing, 3d printing, and pcb soldering, choosing motors.
 
-## daniel alvarez geronimo
+## Daniel Alvarez Geronimo
 
 GUI design; Modules design, testing and develop; Code Project Manager and Develop.
