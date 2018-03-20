@@ -7,6 +7,7 @@ Threads:
 
 
 According to the task of every requirement (list on README of the project) of the application and the max number of threads that the operating system, OS, will split equally between the cores of the RPI the next division was decided:
+
 1-	 Main thread includes GUI: There is not high processing on this branch and no access to low level hardware to split task. Is in charge of passing to the correct layer of the project than can carry specific process. Also, is in charge of updating the GUI, for example the graph of the Temperature, Dials state, actual values, etc.
 
 2-	Sensor thread: Everything related to the sensor is in this thread. Is a class that inherit from Qthread and run all the tasks related to reading from the sensor (sensorthread.h/.cpp). As part of the class it has an instance of another class that represent the MBP180 sensor itself (bmp180.h/.cpp). This class is in charge of the low level functions to communicate, read and covert the data from the physical sensor. 
