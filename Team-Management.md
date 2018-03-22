@@ -16,7 +16,7 @@ the plan was as follows:
 10. Work on the integration of all modules and Final GUI design
 11. Designing the PCB and sending it to the workshop to be fabricated, and then collecting it.
 12. Testing the PCB and mounting the RPI and buttons into the box enclosure.
-# team roles
+# Team Roles
 ## Antreas Kyriacou 
 
 part acquisition, social media engagement, testing and verification.
